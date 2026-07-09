@@ -59,6 +59,9 @@ body {
 .piece.black { background: #1a1a1a; border: 2px solid #555; }
 .piece.red { background: #b71c1c; border: 2px solid #501010; }
 
+body.alt-colors .piece.black { background: #2e7d32; border: 2px solid #1b5e20; }
+body.alt-colors .piece.red { background: #7b1fa2; border: 2px solid #4a148c; }
+
 .piece.king::after {
   content: "\2605";
   display: flex;
@@ -73,5 +76,12 @@ button {
   margin-top: 1rem;
   padding: 0.5rem 1.2rem;
   font-size: 1rem;
+  cursor: pointer;
+}
+
+.theme-toggle {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.95rem;
   cursor: pointer;
 }

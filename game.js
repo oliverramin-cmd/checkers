@@ -12,6 +12,9 @@ let gameOver = false;
 const boardEl = document.getElementById('board');
 const statusEl = document.getElementById('status');
 document.getElementById('newGame').addEventListener('click', startGame);
+document.getElementById('colorToggle').addEventListener('change', (e) => {
+  document.body.classList.toggle('alt-colors', e.target.checked);
+});
 
 function isDark(r, c) {
   return (r + c) % 2 === 1;
